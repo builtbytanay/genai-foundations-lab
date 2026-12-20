@@ -24,6 +24,16 @@ Open <http://localhost:8000>. Run the command from the repository directory. Alt
 
 These are educational simulations. This project does not implement or train a neural LLM. Real tokenizers, learned embedding dimensions, transformer layers, context policies, and neural training are more involved. The site makes no requests to AI services and stores no inputs.
 
+## Suggested learning path
+
+1. **Tokens:** enter English and Bangla text. Compare words and punctuation with the toy token count; remember that a real model may split them differently.
+2. **Embeddings:** compare `cat` with `dog`, then `cat` with `car`. Inspect both vectors and their cosine similarity.
+3. **Transformers:** select an early position and then the final position. Observe how the causal mask prevents attention to later positions.
+4. **Context window:** shrink the budget until the name at the start disappears. Consider why an application might summarize older messages.
+5. **Training:** add more `I like dogs.` examples. Observe how the probability after `like` changes in the count model.
+
+Banglay: protita demo-te input bodle output dekho, tarpor nijer bhashay bojhao keno output bodlalo. Ei experiment-gulo bujhle LLM API ar RAG shekhar dike egote paro.
+
 ## Test
 
 ```sh
