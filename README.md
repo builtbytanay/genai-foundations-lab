@@ -32,7 +32,6 @@ These are educational simulations. This project does not implement or train a ne
 4. **Context window:** shrink the budget until the name at the start disappears. Consider why an application might summarize older messages.
 5. **Training:** add more `I like dogs.` examples. Observe how the probability after `like` changes in the count model.
 
-Banglay: protita demo-te input bodle output dekho, tarpor nijer bhashay bojhao keno output bodlalo. Ei experiment-gulo bujhle LLM API ar RAG shekhar dike egote paro.
 
 ## Test
 
