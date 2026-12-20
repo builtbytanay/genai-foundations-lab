@@ -1,0 +1,8 @@
+{
+  "name": "genai-foundations-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An interactive, dependency-free introduction to five GenAI foundations.",
+  "scripts": { "start": "python3 -m http.server 8000 --bind 127.0.0.1", "test": "node --test" }
+}
